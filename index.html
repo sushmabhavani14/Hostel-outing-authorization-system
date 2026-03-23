@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Outing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>🏨 Hostel Outing System</h2>
+</div>
+
+<!-- Role Selection -->
+<div class="roles">
+    <button onclick="showSection('studentLogin')">👨‍🎓 Student</button>
+    <button onclick="showSection('admin')">🧑‍💼 Admin</button>
+    <button onclick="showSection('parent')">👪 Parent</button>
+</div>
+
+<!-- Student Login -->
+<div id="studentLogin" class="card">
+    <h3>Student Login</h3>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- Student Panel -->
+<div id="studentPanel" class="card">
+    <h3>Raise Outing Request</h3>
+    <input type="text" id="reason" placeholder="Enter reason">
+    <button onclick="sendRequest()">Submit Request</button>
+</div>
+
+<!-- Admin Panel -->
+<div id="admin" class="card">
+    <h3>Admin Dashboard</h3>
+    <p id="adminView">No requests yet</p>
+    <button onclick="forwardToParent()">Forward to Parent</button>
+</div>
+
+<!-- Parent Panel -->
+<div id="parent" class="card">
+    <h3>Parent Approval</h3>
+    <p id="parentView">No request received</p>
+    <button onclick="approve()">Approve</button>
+    <button onclick="reject()">Reject</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
